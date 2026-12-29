@@ -109,7 +109,7 @@ To add or modify events, simply edit `events.json` in the root directory. Any ch
 The container runs on CT 100 alongside `cv` with an identical hardened Angie setup:
 
 - **Host Port**: `8091` mapped to container port `8080`.
-- **Image**: `docker.angie.software/angie:1.12.3-minimal`
+- **Image**: `docker.angie.software/angie:1.12.8-minimal`
 - **Compose Directory**: `/root/compose/for-my-love/docker-compose.yml`
 - **Angie Config**: `/root/compose/for-my-love/angie.conf`
 - **Web Root**: `/root/appdata/for-my-love` (mounted read-only)

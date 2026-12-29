@@ -2,7 +2,7 @@ name: for-my-love
 
 services:
   angie:
-    image: docker.angie.software/angie:1.12.3-minimal
+    image: docker.angie.software/angie:1.12.8-minimal
     container_name: for-my-love
     restart: unless-stopped
 
